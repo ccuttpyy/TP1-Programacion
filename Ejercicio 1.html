@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let cual = prompt("que quieres?: suma, resta, multiplicar, dividir, potencia, resto");
+        if (cual == "suma") {
+            let pri = prompt("elija el primer numero para sumar");
+            let seg = prompt("elija el segundo numero");
+            let res = (pri + seg);
+            console.log("suma" + res);
+        } else if (cual == "resta") {
+            let pri = prompt("elija el primer numero para restar");
+            let seg = prompt("elija el segundo numero");
+            let res = (pri - seg);
+            console.log("resta" + res);
+        } else if (cual == "multiplicar") {
+            let pri = prompt("elija el primer numero para multiplicar");
+            let seg = prompt("elija el segundo numero");
+            let res = (pri * seg);
+            console.log("multiplicacion" + res);
+        } else if (cual == "dividir") {
+            let pri = prompt("elija el primer numero para dividir");
+            let seg = prompt("elija el segundo numero");
+            let res = (pri / seg);
+            console.log("division" + res);
+        } else if (cual == "potencia") {
+            let pri = prompt("elija el primer numero para potencia");
+            let seg = prompt("elija el segundo numero");
+            let res = (pri ** seg);
+            console.log("potencia" + res);
+        } else if (cual == "resto") {
+            let pri = prompt("elija el primer numero para resto");
+            let seg = prompt("elija el segundo numero");
+            let res = (pri % seg);
+            console.log("resto" + res);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num1 = prompt("Elija el primer número");
+        let operador = prompt("Elija el operador +, -, *, /, %");
+        let num2 = prompt("Elija el segundo número");
+        let res;
+        let divi = ((operador == "/" || operador == "%") && num2 == 0) ? true : false;
+        if (divi) {
+            res = "No se puede dividir por cero";
+        }
+        else if (operador == "+") {
+             res = num1 + num2;
+        }
+        else if (operador == "-") {
+            res = num1 - num2;
+        }
+        else if (operador == "*") {
+            res = num1 * num2;
+        }
+        else if (operador == "/") {
+            res = num1 / num2;
+        }
+        else if (operador == "%") {
+            res = num1 % num2;
+        }
+        else {
+            res = "Operador no válido";
+        }
+        console.log("Resultado: " + res);
+    </script>
+</body>
+</html>
